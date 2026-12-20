@@ -55,8 +55,8 @@ INACTIVIDAD_USUARIO = "Tu sesión ha expirado por inactividad"
 
 INFORMACION_BANCARIA_PICHINCHA = (
     "🏦 *Pago Banco Pichincha:*\n\n"
-    "💳 Cuenta: *# 3339836104*\n"
-    "👤 Nombre: *Daniel Jovany Coba Toledo*\n"
+    "💳 Cuenta: *# 2200000000*\n"
+    "👤 Nombre: *Carlos Andrés Mora Vega*\n"
     "📧 Correo: *fer.alejandro1103@gmail.com*\n\n"
     "🔔 Registra este correo al hacer el pago y envíanos el comprobante. 📸✅"
 )
